@@ -1,0 +1,21 @@
+services:
+  - type: web
+    name: smarttrap-public
+    runtime: node
+    plan: free
+    buildCommand: npm run build
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: RUN_SIMULATOR
+        value: "true"
+      - key: AUTO_CAPTURE_SECONDS
+        value: "300"
+      - key: SENSOR_INTERVAL
+        value: "5"
+      - key: ADMIN_KEY
+        generateValue: true
+      - key: DEVICE_TOKEN
+        generateValue: true
