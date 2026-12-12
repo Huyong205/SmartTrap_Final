@@ -1,6 +1,6 @@
 import {useCallback,useEffect,useMemo,useState} from 'react';
 import {Area,AreaChart,Bar,BarChart,CartesianGrid,Legend,Line,LineChart,ResponsiveContainer,Tooltip,XAxis,YAxis} from 'recharts';
-const API='';
+const API='https://smarttrap-public.onrender.com';
 const fmt=(v,n=1)=>v===null||v===undefined||!Number.isFinite(Number(v))?'--':Number(v).toFixed(n);
 const dt=v=>v?new Date(v).toLocaleString('vi-VN'):'--';
 const tm=v=>v?new Date(v).toLocaleTimeString('vi-VN'):'--';
